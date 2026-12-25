@@ -1,0 +1,14 @@
+{
+  "name": "suaniao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "蒜鸟出动：在大学校园里漫步，随时变成站立的蒜头巨鸟，把楼一层层拆塌。浏览器 3D 游戏",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "scripts": {
+    "start": "python3 -m http.server 8000 --directory site",
+    "test": "bash test/run.sh"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}

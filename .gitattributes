@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.b64.json -diff linguist-generated
+site/three.module.min.js -diff linguist-vendored
+site/data/*.json linguist-generated
+*.webp binary
+*.woff2 binary

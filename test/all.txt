@@ -1,0 +1,65 @@
+seen_lib|T=40 node test/seen3.js 74 2 0 high
+seen_class|T=40 node test/seen3.js 79 1 0 high
+seen_class1|T=40 node test/seen3.js 5 2 1 mid
+fault|node test/fault.js
+seen_dorm|T=40 node test/seen3.js 14 1 0 high
+farroad|node test/farroad.js
+gta_a|node test/gta.js a
+gta_e|node test/gta.js e
+evmix0|node test/evmix.js 0
+gta_b|node test/gta.js b
+gta_c|node test/gta.js c
+gta_d|node test/gta.js d
+evmix1|node test/evmix.js 1
+gta_c3|node test/gta.js c
+soak_cycle|node test/soak.js cycle
+soak_wreck|node test/soak.js wreck
+indoor|node test/indoor.js
+libwalk|node test/libwalk.js
+ih_74a|node test/ihit.js 74 2 a
+ih_74b|node test/ihit.js 74 1 b
+ih_74c|node test/ihit.js 74 2 c
+ih_14a|node test/ihit.js 14 1 a
+ih_14b|node test/ihit.js 14 0 b
+ih_14c|node test/ihit.js 14 0 c
+ih_102a|node test/ihit.js 102 0 a
+ih_102b|node test/ihit.js 102 0 b
+ih_55a|node test/ihit.js 55 1 a
+ih_41b|node test/ihit.js 41 0 b
+keys_1|node test/keys.js 1
+veh2|node test/veh2.js
+veh_1|node test/veh.js 1
+veh_2|node test/veh.js 2
+keys_2|node test/keys.js 2
+veh_2b|node test/veh.js 2
+evleak|node test/evleak.js
+veh_2c|node test/veh.js 2
+twow|node test/twow.js trike,shuttle,ebikeD
+nose|node test/nose.js
+gateout|node test/gateout.js
+hedgeside|node test/hedgeside.js
+again|node test/again.js
+free|node test/free.js
+ch0|node test/ch0_bot.js
+st1|node test/story_bot.js 1 0
+touch_port|node test/touch.js port
+touch_land|node test/touch.js land
+stuck|node test/stuck.js
+leak|node test/leak.js
+link|node test/link.js
+gates0|node test/gates.js 0
+netwall|node test/netwall.js
+kerb|node test/kerb.js
+st2|node test/story_bot.js 2 0
+st3|node test/story_bot.js 3 0
+st4|node test/story_bot.js 4 0
+st5|node test/story_bot.js 5 1
+hitch|node test/hitch.js
+shd|node test/shd.js
+gates1|node test/gates.js 1
+gates2|node test/gates.js 2
+greset|node test/gate_reset.js
+fence|node test/fencecount.js
+go60|node test/go60.js
+lowmap|node test/lowmap.js
+sunk|node test/sunk.js

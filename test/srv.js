@@ -1,0 +1,4 @@
+// tiny static server for the tests
+const http=require('http'),fs=require('fs'),path=require('path'),root=path.resolve(process.env.SITE||path.join(__dirname,'../site'));
+const mt={'.html':'text/html','.js':'text/javascript','.json':'application/json','.webp':'image/webp','.woff2':'font/woff2','.bin':'application/octet-stream'};
+module.exports=()=>new Promise(r=>{const s=http.createServer((q,a)=>{let u=decodeURIComponent(q.url.split('?')[0]),f=u.startsWith('/_t/')?path.join(__dirname,u.slice(4)):path.join(root,u);if(f.endsWith('/'))f+='index.html';if((!f.startsWith(root)&&!f.startsWith(__dirname))||!fs.existsSync(f)){a.writeHead(404);a.end();return}a.writeHead(200,{'content-type':mt[path.extname(f)]||'application/octet-stream','content-length':fs.statSync(f).size});fs.createReadStream(f).pipe(a)}).listen(0,()=>r({url:'http://127.0.0.1:'+s.address().port+'/',close:()=>s.close()}))});
